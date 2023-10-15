@@ -1,5 +1,6 @@
-- Apacheを入れる
+- ~~Apacheを入れる~~
 ```bash
+# 結果的にapache2は不要で、certbotのみでできそう
 sudo apt install apache2
 ```
 参考記事：https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-20-04-ja
@@ -10,9 +11,6 @@ sudo systemctl restart apache2
 ```
 
 ```bash
-./acme.sh --issue -d divichart.click -w /var/www/html
-↑だめそう
-
 $ sudo apt install certbot
 参考：https://www.server-world.info/query?os=Ubuntu_22.04&p=ssl&f=2
 
