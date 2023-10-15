@@ -22,6 +22,7 @@ sudo apt upgrade
 ```bash
 sudo apt install certbot
 ```
+- aaa
 ```bash
 sudo certbot certonly --webroot -w /var/www/html -d divichart.click
 ```
