@@ -10,13 +10,32 @@ $ sudo systemctl restart apache2
 
 ---
 
-- Certbot
+# Certbot
+- 前提
 ```bash
-$ sudo apt install certbot
-$ sudo certbot certonly --webroot -w /var/www/html -d divichart.click
-$ sudo systemctl status certbot.timer
-$ sudo systemctl cat certbot.timer
-$ sudo openssl pkcs12 -export -in /etc/letsencrypt/live/divichart.click/fullchain.pem -inkey /etc/letsen
+sudo apt update
+```
+```bash
+sudo apt upgrade
+```
+- インストール
+```bash
+sudo apt install certbot
+```
+```bash
+sudo certbot certonly --webroot -w /var/www/html -d divichart.click
+```
+```bash
+sudo systemctl status certbot.timer
+```
+```bash
+sudo systemctl cat certbot.timer
+```
+```bash
+cd
+```
+```bash
+sudo openssl pkcs12 -export -in /etc/letsencrypt/live/divichart.click/fullchain.pem -inkey /etc/letsen
 crypt/live/divichart.click/privkey.pem -certfile /etc/letsencrypt/live/divichart.click/chain.pem -out keystore.p12
 ```
 参考：https://www.server-world.info/query?os=Ubuntu_22.04&p=ssl&f=2
