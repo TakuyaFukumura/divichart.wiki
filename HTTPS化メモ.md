@@ -8,6 +8,9 @@ $ sudo systemctl restart apache2
 ```
 参考記事：https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-20-04-ja
 
+---
+
+- Certbot
 ```bash
 $ sudo apt install certbot
 $ sudo certbot certonly --webroot -w /var/www/html -d divichart.click
