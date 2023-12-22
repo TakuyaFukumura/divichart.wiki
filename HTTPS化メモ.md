@@ -36,7 +36,9 @@ sudo systemctl cat certbot.timer
 cd
 ```
 ```bash
-sudo openssl pkcs12 -export -in /etc/letsencrypt/live/divichart.click/fullchain.pem -inkey /etc/letsen
-crypt/live/divichart.click/privkey.pem -certfile /etc/letsencrypt/live/divichart.click/chain.pem -out keystore.p12
+sudo openssl pkcs12 -export -in /etc/letsencrypt/live/divichart.click/fullchain.pem -inkey /etc/letsencrypt/live/divichart.click/privkey.pem -certfile /etc/letsencrypt/live/divichart.click/chain.pem -out keystore.p12
 ```
 参考：https://www.server-world.info/query?os=Ubuntu_22.04&p=ssl&f=2
+```bash
+sudo certbot certonly --standalone -d divichart.click
+```
