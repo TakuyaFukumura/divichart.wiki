@@ -6,3 +6,9 @@ Welcome to the divichart wiki!
 * login or ゲストログイン　←→　アカウント作成
 * ↓
 * チャート
+
+## LPイメージ
+* ヘッダーにアプリ名
+* ログイン
+* ゲストログイン
+* 機能紹介
